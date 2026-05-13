@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to bottom, #bcdeca, #065628);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border: 2px solid black;
+    border-radius: 18px;
+    box-shadow: 3px 3px 3px gray;
+    background-color: rgb(238, 238, 80);
+    width: 600px;
+    padding: 15px;
+    text-align: center;
+}
+
+.container h1{
+    margin-bottom: 15px;
+    color: rgb(42, 4, 4);
+}
+
+.quote{
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.quote span.correct{
+    color: green;
+}
+
+.quote span.incorrect{
+    color: red;
+    text-decoration: underline;
+}
+
+textarea{
+    width: 90%;
+    height: 100px;
+    border: 2px solid rgb(78, 3, 78);
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 16px;
+    resize: none;
+}
+
+textarea:focus{
+    border-color: blue;
+    border: 3px solid rgb(78, 3, 78);
+}
+
+.info{
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+button{
+    width: 100px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 2.5px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 12px;
+    margin-bottom: 16px;
+    background-color: lightcyan;
+    color: darkblue;
+    transition: 0.2s;
+}
+
+button:hover{
+    background-color: rgb(23, 118, 23);
+    color: lightgoldenrodyellow;
+}
+
+button:active{
+    transform: scale(0.95);
+}
